@@ -1,3 +1,3 @@
 POSTMAN Token Request Endpoint Example
 
-!(images\gitPics\postmanTokenRequest.PNG)
+![](images\gitPics\postmanTokenRequest.PNG)
